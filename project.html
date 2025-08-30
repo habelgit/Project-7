@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Project</title>
+    </head>
+
+    <body>
+        <p id="result"></p>
+
+        <script>
+            try {
+                var a = "Habel";
+                var b = "Jacob";
+                var c = add(a+b);
+            }
+
+            catch(err) {
+                document.getElementById("result").innerHTML = err.message;
+            }
+
+        </script>
+    </body> 
+</html>
